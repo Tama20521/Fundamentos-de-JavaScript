@@ -1,0 +1,165 @@
+//Practica_#1
+console.log('Practica_1_:Mi primer Programa')
+//Declarar la variables
+let nombre = 'Guerlin';
+let apellido ='Tama';
+let edad =39;
+let ciudad ='Mao Valverde';
+//Mostrar Informacion
+console.log(`Nombre: ${nombre}`);
+console.log(`Apellido:${apellido}`);
+console.log(`Edad:${edad}`);
+console.log(`Ciudad:${ciudad}`);
+console.log('------FIN-----');
+console.log('\n');
+
+//Practica#2_Operaciones Matematica
+console.log('Practica#2_Operaciones Matematica')
+let num1 = 10;
+let num2 = 5;
+console.log(`Numnero 1:${num1}`)
+console.log(`Numnero 2:${num2}`)
+console.log(`Suma:${num1 + num2}`)
+console.log(`Resta:${num1 - num2}`)
+console.log(`Multiplicacion:${num1 * num2}`)
+console.log(`Division:${num1 / num2}`)
+console.log(`Modulo:${num1 % num2}`)
+console.log('------FIN-----');
+console.log('\n');
+
+//Practica_3 Calculo de Temperatura
+console.log('Practica_3 Calculo de Temperatura')
+let celsius=30;
+let fahrenheit=(celsius *9/5)+32;
+console.log(`Celsius:${celsius}ºC`);
+console.log(`Resultado:${fahrenheit}ºF`);
+console.log('------FIN-----');
+console.log('\n');
+
+//Practica_4 Calculo de edad
+console.log('Practica_4 Calculo de Edad');
+let añoactual =2026;
+let añonacimiento=1986;
+let edadcalculado= añoactual-añonacimiento;
+console.log(`Año Actual:${añoactual}`);
+console.log(`Año Nacimiento:${añonacimiento}`);
+console.log(`Edad:${edadcalculado} años`);
+console.log('-----Fin----');
+console.log('\n');
+
+//Practica_5 Definir si es mayor o menor por la edad
+console.log('---Definir si es Mayor o Menor de edad---');
+let edadpersona=16;
+if(edadpersona>=18)
+ {
+    console.log(`Eres Mayor de edad: tienes ${edadpersona} años`)
+}
+else
+{
+console.log(` Eres Menor de edad:tienes ${edadpersona} años`)
+}
+console.log('---Fin---')
+console.log('\n');
+
+//Practica_6 Sistema de Clificaciones
+console.log('Practica_6 Sistema de Calificaciones');
+let nota=60;
+let calificacion;
+if(nota >=90 && nota <= 100){
+    calificacion='A';
+
+}else if(nota >=80 && nota <= 89){
+
+    calificacion='B';
+}else if(nota >=70 && nota <= 79){
+
+    calificacion='C';
+}else if(nota >=60 && nota <= 69){
+     calificacion='D';
+}else if(nota >=60 && nota <= 0){
+     calificacion='F';
+}else{
+    calificacion='Nota invalida';
+}
+console.log(`Nota: ${nota}`);
+console.log(`Resultado: ${calificacion}`);
+console.log('---FIN---');
+console.log('\n');
+
+//Practica_7 Dia de la semana Con switch
+console.log('Practica_7 Dia de la semana Con switch');
+let dianumero=6;
+let dianombre;
+switch(dianumero){
+case 1:dianombre='Lunes';
+break;
+case 2:dianombre='Martes';
+break;
+case 3:dianombre='Miercoles';
+break;
+case 4:dianombre='Jueves';
+break;
+case 5:dianombre='Viernes';
+break;
+case 6:dianombre='Sabado';
+break;
+case 7:dianombre='Domingo';
+default: dianombre='Numero invalido';
+}
+console.log(`Numero: ${dianumero}->${dianombre}`);
+console.log('---FIN---');
+console.log('\n');
+
+
+//Practica_8 tabla de Multiplicacion del 5
+console.log('Practica_8 Tabla de Multiplicacion');
+let tabla=5;
+for (let i=1;i<=10;i++){
+
+    console.log(`${tabla} x ${i}=${tabla *i}`)
+}
+console.log('---FIN---')
+console.log('\n');
+
+//Practica_9 Numeros pares del 1 al 100
+
+console.log('Numeros pares del 1 al 100');
+for (let i=1;i<=100;i++){
+    if(i%2==0){
+
+        console.log(i);
+    }
+   
+}
+ console.log('---FIN---')
+console.log('\n');
+
+
+//Practica_12 promedio y estado de Alumnos
+console.log('Arreglo Con 5 notas de un Estudiante')
+//declarar arreglo con 5 notas
+let notas=[80,90,75,95,85];
+
+//calcular promrdio
+let suma=0;
+for (let i=0;i<notas.length;i++){
+    suma +=notas[i];
+}
+let promedio= suma/notas.length;
+//Determinar si aprueba o reprueba(Aprueba con >=70,)
+let estado;
+if (promedio >=70){
+
+    estado='APROBADO';
+}
+else{
+    estado='REPROBADO';
+}
+//Mostrar Resultado
+console.log('Notas:');
+for(let i=0;i < notas.length;i++){
+    console.log(notas[i]);
+}
+console.log(`Promedio:${promedio}`);
+console.log(`Estado:${estado}`);
+console.log('---FIN---');
